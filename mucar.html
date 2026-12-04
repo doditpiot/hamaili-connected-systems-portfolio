@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=2">
 </head>
 <body class="case-page">
   <header class="case-top"><div class="wrap case-nav">
@@ -18,29 +18,43 @@
   </div></header>
   <main>
     <section class="case-hero wrap">
-      <p class="feature-kicker"><span lang="fr">Nord Franche-Comté · Projet de recherche appliquée</span><span lang="en" hidden>Northern Franche-Comté · Applied research project</span></p>
+      <p class="feature-kicker"><span lang="fr">Mobilité intelligente · Nord Franche-Comté</span><span lang="en" hidden>Intelligent mobility · Northern Franche-Comté</span></p>
       <h1>MuCAR</h1>
       <p class="case-lead"><span lang="fr">Données de transport, itinéraires multimodaux et covoiturage.</span><span lang="en" hidden>Transport data, multimodal routes and carpooling.</span></p>
       <p><span lang="fr">Une suite d’applications pour explorer les réseaux régionaux, calculer des itinéraires multimodaux et organiser des trajets en covoiturage.</span><span lang="en" hidden>A suite of applications for exploring regional transport networks, planning multimodal routes and organising carpool journeys.</span></p>
-      <nav class="case-jump" aria-label="MuCAR">
-        <a href="#applications"><span lang="fr">Les trois applications</span><span lang="en" hidden>The three applications</span> ↓</a>
-        <a href="#contributions"><span lang="fr">Mes contributions</span><span lang="en" hidden>My contributions</span> ↓</a>
-        <a data-back="publications" href="./#publications"><span lang="fr">Les publications</span><span lang="en" hidden>Research papers</span> ↗</a>
+      <nav class="case-jump case-apps-nav" aria-label="Applications MuCAR">
+        <a href="#showroom">
+      <strong>MuCAR Showroom</strong>
+      <span><span lang="fr">Explorer les réseaux de transport</span><span lang="en" hidden>Explore transport networks</span></span>
+      <span class="case-jump-arrow" aria-hidden="true">↓</span>
+    </a><a href="#planner">
+      <strong>MuCAR Planner</strong>
+      <span><span lang="fr">Comparer des itinéraires multimodaux</span><span lang="en" hidden>Compare multimodal routes</span></span>
+      <span class="case-jump-arrow" aria-hidden="true">↓</span>
+    </a><a href="#covoiturage">
+      <strong>MuCAR Covoiturage</strong>
+      <span><span lang="fr">Publier ou rechercher un trajet</span><span lang="en" hidden>Offer or find a ride</span></span>
+      <span class="case-jump-arrow" aria-hidden="true">↓</span>
+    </a>
       </nav>
+      <div class="case-related">
+        <a class="text-link" href="#contributions"><span lang="fr">Mes contributions</span><span lang="en" hidden>My contributions</span> ↓</a>
+        <a class="text-link" data-back="publications" href="./#publications"><span lang="fr">Publications liées au projet</span><span lang="en" hidden>Related research papers</span> ↗</a>
+      </div>
     </section>
     <section id="applications" class="wrap case-content">
       <h2><span lang="fr">Les trois applications</span><span lang="en" hidden>The three applications</span></h2>
-      <article class="app-story">
+      <article id="showroom" class="app-story">
       <div class="story-copy">
         <p class="feature-kicker">MuCAR Showroom</p>
         <h3><span lang="fr">Explorer les réseaux de transport</span><span lang="en" hidden>Explore transport networks</span></h3>
         <p><span lang="fr">La carte réunit les arrêts, horaires, lignes et couches d’infrastructure du territoire. Sélectionnez une date et un arrêt pour consulter les départs disponibles.</span><span lang="en" hidden>The map brings together stops, schedules, routes and infrastructure layers. Choose a date and a stop to see the available departures.</span></p>
         <a class="text-link" href="https://mucar-showroom.duckdns.org/"><span lang="fr">Ouvrir MuCAR Showroom</span><span lang="en" hidden>Open MuCAR Showroom</span> ↗</a>
       </div>
-      <a class="story-shot" href="mucar-showroom.webp"><figure class="story-image"><img src="mucar-showroom.webp" width="1280" height="720" alt="MuCAR Showroom" loading="lazy" decoding="async">
+      <a class="story-shot" href="mucar-agregation.webp"><figure class="story-image"><img src="mucar-agregation.webp" width="1620" height="879" alt="MuCAR Showroom" loading="lazy" decoding="async">
         <figcaption><span lang="fr">Agrandir la capture de MuCAR Showroom</span><span lang="en" hidden>Enlarge the MuCAR Showroom screenshot</span> ↗</figcaption>
       </figure></a>
-    </article><article class="app-story">
+    </article><article id="planner" class="app-story">
       <div class="story-copy">
         <p class="feature-kicker">MuCAR Planner</p>
         <h3><span lang="fr">Comparer des itinéraires multimodaux</span><span lang="en" hidden>Compare multimodal routes</span></h3>
@@ -50,7 +64,7 @@
       <a class="story-shot" href="mucar-planner.webp"><figure class="story-image"><img src="mucar-planner.webp" width="1280" height="720" alt="MuCAR Planner" loading="lazy" decoding="async">
         <figcaption><span lang="fr">Agrandir la capture de MuCAR Planner</span><span lang="en" hidden>Enlarge the MuCAR Planner screenshot</span> ↗</figcaption>
       </figure></a>
-    </article><article class="app-story">
+    </article><article id="covoiturage" class="app-story">
       <div class="story-copy">
         <p class="feature-kicker">MuCAR Covoiturage</p>
         <h3><span lang="fr">Publier ou rechercher un trajet</span><span lang="en" hidden>Offer or find a ride</span></h3>
