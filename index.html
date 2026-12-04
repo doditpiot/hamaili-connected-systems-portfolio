@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="HAMAILI Imad — ingénieur systèmes connectés. Du capteur à la décision : logiciel, réseaux TCP/IP, IoT embarqué, cybersécurité, données, DevOps et IA, assemblés en une seule chaîne." />
-  <meta name="author" content="HAMAILI Imad" />
-  <meta property="og:title" content="HAMAILI Imad · Connected Systems" />
-  <meta property="og:description" content="Du capteur à la décision — un profil d'ingénieur qui tient toute la pile : edge, réseau, services, données et intelligence." />
+  <meta name="description" content="Portfolio d’Ahmed-Imad Hamaili. Projets MuCAR, recherche IEEE en mobilité intelligente, IoT, réseaux et infrastructure." />
+  <meta name="author" content="Ahmed-Imad Hamaili" />
+  <meta property="og:title" content="Ahmed-Imad Hamaili · Systèmes connectés et mobilité" />
+  <meta property="og:description" content="Projets MuCAR, trois articles IEEE et Best Paper Award IEEE CPSCom 2026." />
   <meta property="og:type" content="website" />
-  <title>HAMAILI Imad · Connected Systems</title>
+  <meta property="og:url" content="https://doditpiot.github.io/hamaili-connected-systems-portfolio/" />
+  <meta property="og:image" content="https://doditpiot.github.io/hamaili-connected-systems-portfolio/mucar-showroom.webp" />
+  <title>Ahmed-Imad Hamaili · Systèmes connectés et mobilité</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -551,22 +553,20 @@
       .signal { display: none; }
     }
   </style>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
   <!-- ===================== HEADER ===================== -->
   <header class="top" data-elevated="false">
     <div class="wrap top-inner">
       <a class="brand" href="#top" aria-label="Haut de page">
-        <span class="idx">~/</span>
-        <span class="nm">HAMAILI</span>
+        <span class="nm">Ahmed-Imad Hamaili</span>
         <span class="role" data-i18n="brandRole">systèmes connectés</span>
       </a>
       <nav class="nav" aria-label="Navigation">
-        <a href="#profile" data-i18n="navProfile">Profil</a>
-        <a href="#experience" data-i18n="navExp">Expérience</a>
-        <a href="#education" data-i18n="navEdu">Formation</a>
-        <a href="#stack" data-i18n="navStack">Pile</a>
         <a href="#projects" data-i18n="navProjects">Projets</a>
+        <a href="#publications" data-i18n="navResearch">Publications</a>
+        <a href="#experience" data-i18n="navExp">Expérience</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
       <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
@@ -576,50 +576,96 @@
 
   <main id="top">
     <!-- ===================== HERO ===================== -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="rev">
-          <p class="eyebrow"><span data-i18n="heroKick1">ingénieur</span><span class="bar">/</span><span data-i18n="heroKick2">systèmes connectés</span></p>
-          <h1 data-i18n="heroTitle">Du capteur à la décision, je construis <span class="hl">toute la chaîne.</span></h1>
-          <p class="hero-lead" data-i18n="heroLead">Logiciel, réseaux TCP/IP, IoT embarqué, données, cybersécurité, DevOps et IA — assemblés pour que capteurs, protocoles, services et modèles parlent la même langue.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#stack"><span data-i18n="cta1">Parcourir la pile</span><span class="arr">↓</span></a>
-            <a class="btn btn-ghost" href="#projects"><span data-i18n="cta2">Voir les projets</span><span class="arr">↗</span></a>
-          </div>
-        </div>
-
-        <div class="stack rev" aria-label="Pile système interactive">
-          <div class="stack-head">
-            <span data-i18n="stackKick">pile système</span>
-            <b data-i18n="stackHint">capteur → décision</b>
-            <span class="axis" data-i18n="stackAxis">edge → intelligence</span>
-          </div>
-          <div class="stack-body" id="stackBody">
-            <div class="signal"></div>
-          </div>
-          <div class="stack-foot">
-            <div><b id="mRepos">—</b><span data-i18n="mReposL">dépôts</span></div>
-            <div><b id="mLayers">—</b><span data-i18n="mLayersL">couches</span></div>
-            <div><b>FR·EN</b><span data-i18n="mLangL">bilingue</span></div>
-          </div>
-        </div>
+<section id="profile" class="hero portfolio-hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-role" data-i18n="heroRole">Ingénierie des systèmes connectés</p>
+      <h1>Ahmed-Imad<br>Hamaili</h1>
+      <p class="hero-lead" data-i18n="heroLead">Je développe des applications pour la mobilité, de l’intégration des données de transport au calcul d’itinéraires et au déploiement web. Mes autres projets portent sur l’IoT, les réseaux et la supervision.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mucar.html" data-mucar-link><span data-i18n="heroProjects">Découvrir MuCAR</span><span class="arr" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#publications"><span data-i18n="heroPublications">Voir les publications</span><span class="arr" aria-hidden="true">↓</span></a>
       </div>
-    </section>
+      <a class="hero-award" href="#publications"><span aria-hidden="true">✦</span><span data-i18n="heroAward">Best Paper Award · IEEE CPSCom 2026</span></a>
+    </div>
+    <figure class="portrait">
+      <img src="ahmed-imad-hamaili.webp" width="400" height="400" alt="Ahmed-Imad Hamaili" decoding="async">
+      <figcaption data-i18n="heroPlace">Montbéliard, France</figcaption>
+    </figure>
+  </div>
+</section>
 
-    <!-- ===================== PROFILE ===================== -->
-    <section id="profile" class="block">
+
+
+    <section id="projects" class="block">
       <div class="wrap">
         <div class="head rev">
-          <p class="eyebrow" data-i18n="profileKick">profil</p>
-          <h2 data-i18n="profileTitle">Là où le logiciel rencontre le matériel.</h2>
+          <h2 data-i18n="projectsTitle">Projets d’ingénierie</h2>
+          <p data-i18n="projectsText">Mobilité, supervision IoT, réseaux et infrastructure. Chaque projet sélectionné précise ce que j’ai réalisé et les technologies utilisées.</p>
         </div>
-        <div class="rev">
-          <p class="profile-lead" data-i18n="profileLead">Ingénieur IoT, 28 ans, basé à Montbéliard. Je conçois des systèmes connectés de bout en bout : acquisition embarquée, transmission des mesures, stockage et supervision via tableaux de bord — avec, quand le cas s'y prête, une couche IA pour l'analyse de signaux et séries temporelles.</p>
-          <p class="profile-pos" data-i18n="profilePos">Le réseau, la donnée et la cybersécurité ne sont pas des à-côtés : ce sont les conditions pour qu'une chaîne IoT tienne en production.</p>
-        </div>
+
+<a class="mucar-feature" href="mucar.html" data-mucar-link>
+  <div class="feature-copy">
+    <p class="feature-kicker" data-i18n="mucarKicker">Nord Franche-Comté · Projet de recherche appliquée</p>
+    <h3 data-i18n="mucarTitle">MuCAR, mobilité intelligente</h3>
+    <p data-i18n="mucarSummary">Une suite d’applications pour explorer les réseaux régionaux, calculer des itinéraires multimodaux et organiser des trajets en covoiturage.</p>
+    <ul class="project-points"><li data-i18n="mucarPoint1">Intégrer les horaires, les arrêts et les calendriers GTFS dans un référentiel commun.</li><li data-i18n="mucarPoint2">Relier les offres de covoiturage au calcul d’itinéraires et à la visualisation cartographique.</li><li data-i18n="mucarPoint3">Déployer et maintenir les trois applications web et leurs API sous Linux.</li></ul>
+    <span class="feature-link"><span data-i18n="mucarOpen">Voir le projet et les captures</span> <span aria-hidden="true">↗</span></span>
+  </div>
+  <div class="feature-map"><img src="mucar-showroom.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></div>
+</a>
+        <a class="text-link more-projects" href="#catalogue"><span data-i18n="moreProjects">Voir les autres projets</span> ↓</a>
       </div>
     </section>
+<section id="publications" class="block research">
+  <div class="wrap">
+    <div class="section-intro">
+      <div><h2 data-i18n="researchTitle">Publications de recherche</h2>
+      <p data-i18n="researchIntro">Trois articles acceptés dans trois conférences IEEE en 2026. Travaux coécrits avec Philippe H. Canalda sur les données et le calcul d’itinéraires en mobilité régionale.</p></div>
+      <a class="text-link" href="https://www.ieee-cybermatics2026.org/program/cybermatics"><span data-i18n="researchProgram">Consulter le programme IEEE</span> ↗</a>
+    </div>
+    <div class="papers"><article class="paper paper-award">
+        <div><p class="paper-venue">IEEE CPSCom 2026 <span class="award-tag">Best Paper Award</span></p>
+        <h3 lang="en">Beyond Isochrones: Auditable Anytime Search for Executable Multimodal Exploration Chains</h3>
+        <p class="paper-authors">Ahmed-Imad Hamaili, Philippe H. Canalda</p>
+        <p><span data-i18n="paper0">Construire une suite de déplacements réalisables à pied, à vélo et en transport public sous une limite de temps. La méthode conserve une trace des choix de recherche et vérifie les horaires des étapes avec les données GTFS.</span></p></div>
+        <a class="certificate" href="ieee-cpscom-best-paper.webp">
+          <img src="ieee-cpscom-best-paper.webp" width="1770" height="1291" alt="" loading="lazy" decoding="async">
+          <span data-i18n="awardCaption">Voir le certificat du Best Paper Award</span> <span aria-hidden="true">↗</span>
+        </a>
+      </article><article class="paper">
+        <div><p class="paper-venue">IEEE SmartData 2026</p>
+        <h3 lang="en">One Territory, Heterogeneous Mobility Data: An Auditable Web-API Contract for Regional Analytics</h3>
+        <p class="paper-authors">Ahmed-Imad Hamaili, Philippe H. Canalda</p>
+        <p><span data-i18n="paper1">Interroger avec une même API six flux GTFS, les offres de covoiturage, les vélos et les parkings. Les résultats sont filtrables par zone et par période et leur provenance reste vérifiable.</span></p></div>
 
+      </article><article class="paper">
+        <div><p class="paper-venue">IEEE iThings 2026</p>
+        <h3 lang="en">Transit First, Carpool When Needed: A Bounded Flexible Layer for Regional Multimodal Planning</h3>
+        <p class="paper-authors">Ahmed-Imad Hamaili, Philippe H. Canalda</p>
+        <p><span data-i18n="paper2">Évaluer le covoiturage en complément des transports publics sur 924 demandes identiques. La politique de recherche flexible a trouvé un trajet pour 873 demandes, contre 697 avec les transports publics seuls.</span></p></div>
+
+      </article></div>
+  </div>
+</section>
+    <section id="catalogue" class="block">
+      <div class="wrap">
+        <h2 class="selected-title" data-i18n="selectedTitle">Autres projets sélectionnés</h2>
+        <div class="toolbar rev">
+          <div class="filters" id="filters"></div>
+          <input class="search" id="search" type="search" aria-label="Rechercher" />
+        </div>
+
+        <div class="feat" id="featured"></div>
+
+        <div class="index-head rev">
+          <h3 data-i18n="indexTitle">Index des dépôts</h3>
+          <span class="count" id="count"></span>
+        </div>
+        <div class="repo-index" id="repoIndex"></div>
+        <p id="no-results" data-i18n="noResults" hidden>Aucun dépôt ne correspond à cette recherche.</p>
+      </div>
+    </section>
     <!-- ===================== EXPERIENCE ===================== -->
     <section id="experience" class="block">
       <div class="wrap">
@@ -651,6 +697,16 @@
           <h2 data-i18n="skillsTitle">La pile, couche par couche.</h2>
           <p data-i18n="skillsText">Chaque domaine est une couche de la même chaîne — du socle logiciel et de l'edge embarqué jusqu'à l'intelligence appliquée. Choisis une couche pour voir ce que je maîtrise, avec quoi, et comment elle se branche aux autres.</p>
         </div>
+        <details class="stack-details"><summary data-i18n="showStack">Voir les couches du système</summary>        <div class="stack rev" aria-label="Pile système interactive">
+          <div class="stack-head">
+            <span data-i18n="stackKick">pile système</span>
+            <b data-i18n="stackHint">capteur → décision</b>
+            <span class="axis" data-i18n="stackAxis">edge → intelligence</span>
+          </div>
+          <div class="stack-body" id="stackBody">
+            <div class="signal"></div>
+          </div>
+        </div></details>
         <div class="focus rev">
           <div class="rail" id="rail"></div>
           <article class="panel" id="panel"></article>
@@ -659,28 +715,7 @@
     </section>
 
     <!-- ===================== PROJECTS ===================== -->
-    <section id="projects" class="block">
-      <div class="wrap">
-        <div class="head rev">
-          <p class="eyebrow" data-i18n="projectsKick">projets</p>
-          <h2 data-i18n="projectsTitle">Des dépôts, pas des slogans.</h2>
-          <p data-i18n="projectsText">Filtre par domaine ou cherche un protocole, un langage, une techno. Les projets clés sont détaillés ; le reste est indexé en clair, comme un journal de labo.</p>
-        </div>
 
-        <div class="toolbar rev">
-          <div class="filters" id="filters"></div>
-          <input class="search" id="search" type="search" aria-label="Rechercher" />
-        </div>
-
-        <div class="feat" id="featured"></div>
-
-        <div class="index-head rev">
-          <h3 data-i18n="indexTitle">Index des dépôts</h3>
-          <span class="count" id="count"></span>
-        </div>
-        <div class="repo-index" id="repoIndex"></div>
-      </div>
-    </section>
 
     <!-- ===================== CONTACT ===================== -->
     <section id="contact" class="block">
@@ -716,8 +751,9 @@
   </main>
 
   <footer>
+    <div class="wrap footer-nav"><a href="#education" data-i18n="navEdu">Formation</a><a href="#stack" data-i18n="navStack">Compétences</a><a href="#top">↑</a></div>
     <div class="wrap foot-inner">
-      <span class="fl">HAMAILI Imad · <span data-i18n="footTag">systèmes connectés</span></span>
+      <span class="fl">Ahmed-Imad Hamaili · <span data-i18n="footTag">systèmes connectés</span></span>
       <span class="fr"><span data-i18n="footNote">2026</span></span>
     </div>
   </footer>
@@ -769,6 +805,7 @@
         master: 'Ce que je maîtrise', tools: 'Technologies', related: 'Projets liés', how: 'Comment ça se branche',
         countTpl: (n) => `${n} dépôt${n > 1 ? 's' : ''}`,
         filters: { All: 'Tous', Software: 'Software', API: 'APIs', Networks: 'Réseaux', IoT: 'IoT', Security: 'Cyber', Data: 'Données', DevOps: 'DevOps', Distributed: 'Distribué', AI: 'IA', Mobility: 'Mobilité', Embedded: 'Embarqué', Apps: 'Apps' },
+        ...{"navResearch": "Publications", "heroRole": "Ingénierie des systèmes connectés", "heroPlace": "Montbéliard, France", "heroLead": "Je développe des applications pour la mobilité, de l’intégration des données de transport au calcul d’itinéraires et au déploiement web. Mes autres projets portent sur l’IoT, les réseaux et la supervision.", "heroProjects": "Découvrir MuCAR", "heroPublications": "Voir les publications", "heroAward": "Best Paper Award · IEEE CPSCom 2026", "projectsTitle": "Projets d’ingénierie", "projectsText": "Mobilité, supervision IoT, réseaux et infrastructure. Chaque projet sélectionné précise ce que j’ai réalisé et les technologies utilisées.", "mucarTitle": "MuCAR, mobilité intelligente", "mucarKicker": "Nord Franche-Comté · Projet de recherche appliquée", "mucarSummary": "Une suite d’applications pour explorer les réseaux régionaux, calculer des itinéraires multimodaux et organiser des trajets en covoiturage.", "mucarPoint1": "Intégrer les horaires, les arrêts et les calendriers GTFS dans un référentiel commun.", "mucarPoint2": "Relier les offres de covoiturage au calcul d’itinéraires et à la visualisation cartographique.", "mucarPoint3": "Déployer et maintenir les trois applications web et leurs API sous Linux.", "mucarOpen": "Voir le projet et les captures", "selectedTitle": "Autres projets sélectionnés", "moreProjects": "Voir les autres projets", "indexTitle": "Catalogue GitHub", "expTitle": "Expérience professionnelle", "expText": "Recherche appliquée en mobilité, déploiement IoT et administration réseau.", "eduTitle": "Formations et distinctions", "skillsTitle": "Compétences techniques", "skillsText": "Sélectionnez un domaine pour explorer les technologies et les projets associés.", "contactTitle": "Échanger sur un projet", "contactText": "Mobilité intelligente, IoT, systèmes distribués et infrastructure.", "noResults": "Aucun dépôt ne correspond à cette recherche.", "researchTitle": "Publications de recherche", "researchIntro": "Trois articles acceptés dans trois conférences IEEE en 2026. Travaux coécrits avec Philippe H. Canalda sur les données et le calcul d’itinéraires en mobilité régionale.", "researchProgram": "Consulter le programme IEEE", "awardCaption": "Voir le certificat du Best Paper Award", "paper0": "Construire une suite de déplacements réalisables à pied, à vélo et en transport public sous une limite de temps. La méthode conserve une trace des choix de recherche et vérifie les horaires des étapes avec les données GTFS.", "paper1": "Interroger avec une même API six flux GTFS, les offres de covoiturage, les vélos et les parkings. Les résultats sont filtrables par zone et par période et leur provenance reste vérifiable.", "paper2": "Évaluer le covoiturage en complément des transports publics sur 924 demandes identiques. La politique de recherche flexible a trouvé un trajet pour 873 demandes, contre 697 avec les transports publics seuls.", "showStack": "Voir les couches du système", "navStack": "Compétences"},
       },
       en: {
         brandRole: 'connected systems',
@@ -806,6 +843,7 @@
         master: 'What I work with', tools: 'Technologies', related: 'Linked projects', how: 'How it plugs in',
         countTpl: (n) => `${n} repositor${n > 1 ? 'ies' : 'y'}`,
         filters: { All: 'All', Software: 'Software', API: 'APIs', Networks: 'Networks', IoT: 'IoT', Security: 'Cyber', Data: 'Data', DevOps: 'DevOps', Distributed: 'Distributed', AI: 'AI', Mobility: 'Mobility', Embedded: 'Embedded', Apps: 'Apps' },
+        ...{"navResearch": "Publications", "heroRole": "Connected systems engineering", "heroPlace": "Montbéliard, France", "heroLead": "I build mobility applications, from integrating transport data to routing and web deployment. My other projects cover IoT, networking and monitoring.", "heroProjects": "Explore MuCAR", "heroPublications": "View publications", "heroAward": "Best Paper Award · IEEE CPSCom 2026", "projectsTitle": "Engineering projects", "projectsText": "Mobility, IoT monitoring, networking and infrastructure. Each selected project describes what I built and the technologies I used.", "mucarTitle": "MuCAR, intelligent mobility", "mucarKicker": "Northern Franche-Comté · Applied research project", "mucarSummary": "A suite of applications for exploring regional transport networks, planning multimodal routes and organising carpool journeys.", "mucarPoint1": "Integrate GTFS schedules, stops and calendars into a shared data model.", "mucarPoint2": "Connect carpool offers to route planning and map visualisation.", "mucarPoint3": "Deploy and maintain the three web applications and their APIs on Linux.", "mucarOpen": "View the project and screenshots", "selectedTitle": "Other selected projects", "moreProjects": "View other projects", "indexTitle": "GitHub catalogue", "expTitle": "Professional experience", "expText": "Applied mobility research, IoT deployment and network administration.", "eduTitle": "Education and honours", "skillsTitle": "Technical skills", "skillsText": "Select a field to explore the related technologies and projects.", "contactTitle": "Discuss a project", "contactText": "Intelligent mobility, IoT, distributed systems and infrastructure.", "noResults": "No repositories match this search.", "researchTitle": "Research publications", "researchIntro": "Three papers accepted at three IEEE conferences in 2026. Co-authored with Philippe H. Canalda on regional mobility data and route planning.", "researchProgram": "View the IEEE programme", "awardCaption": "View the Best Paper Award certificate", "paper0": "Construct a feasible chain of walk, cycle and public transport legs within a time budget. The method records search decisions and checks the timing of the legs against GTFS data.", "paper1": "Query six GTFS feeds, carpool offers, bikes and parking through one API. Results can be filtered by area and time window, with traceable provenance.", "paper2": "Evaluate carpooling as a complement to public transit across the same 924 requests. The flexible search policy found a journey for 873 requests, compared with 697 using public transit alone.", "showStack": "View the system layers", "navStack": "Skills"},
       },
     };
 
@@ -825,7 +863,7 @@
           en: ['Object-oriented and procedural programming', 'Data structures, application logic, code organization', 'Web, backend, mobile apps and technical scripts'],
         },
         tools: ['Python', 'Java', 'C', 'C++', 'C#', 'PHP', 'Pascal', 'JavaScript', 'Dart', 'Kotlin', 'Swift', 'HTML/CSS', 'SQL'],
-        projects: ['java-tcp-chat', 'java-swing-calculator', 'kotlin-notes', 'sensor-network-graph-analyzer', 'wedding-guest-manager'],
+        projects: ['java-socket-chat-application', 'java-swing-calculator', 'kotlin-notes', 'sensor-network-graph-analyzer', 'wedding-guest-manager'],
         how: {
           fr: 'Cette couche nourrit toutes les autres : APIs, dashboards, outils de parsing, simulateurs, applis mobiles et moteurs de calcul reposent dessus.',
           en: 'This layer feeds all the others: APIs, dashboards, parsers, simulators, mobile apps and calculation engines all sit on top of it.',
@@ -1016,8 +1054,8 @@
     /* Professional experience, most recent first */
     const experience = [
       {
-        id: 'mucar', current: true,
-        when: { fr: 'Fév. 2026 – Présent', en: 'Feb. 2026 – Present' },
+        id: 'mucar', current: false,
+        when: { fr: 'Fév. – août 2026', en: 'Feb. – Aug. 2026' },
         role: { fr: 'Stagiaire Recherche — Covoiturage Dynamique & Intégration API', en: 'Research Intern — Dynamic Carpooling & API Integration' },
         org: { fr: 'Stage · Laboratoires FEMTO-ST & THEMA · Montbéliard, France', en: 'Internship · FEMTO-ST & THEMA research labs · Montbéliard, France' },
         body: {
@@ -1033,7 +1071,7 @@
         tools: ['Flask', 'FastAPI', 'MongoDB', 'PostgreSQL', 'PostGIS', 'GbFCA', 'Docker Compose'],
         metrics: [],
         repo: null,
-        repoNote: { fr: 'projet de stage en cours · dépôt non public', en: 'ongoing internship project · private repository' },
+        projectLink: { url: 'mucar.html', fr: 'Voir le projet MuCAR', en: 'View the MuCAR project' },
       },
       {
         id: 'mobility', current: true,
@@ -1053,7 +1091,7 @@
         tools: ['FastAPI', 'GTFS', 'PostGIS', 'NetworkX', 'Pandas', 'Leaflet'],
         metrics: [],
         repo: null,
-        repoNote: { fr: 'projet de recherche en cours · pas encore publié', en: 'ongoing research project · not yet public' },
+        projectLink: { url: '#publications', fr: 'Voir les publications', en: 'View the publications' },
       },
       {
         id: 'cloud', current: false,
@@ -1122,7 +1160,7 @@
     /* Education, most recent first */
     const education = [
       {
-        id: 'master-iot', level: 'MASTER 2', yr: { fr: 'Prévu août 2026', en: 'Expected Aug. 2026' },
+        id: 'master-iot', level: 'MASTER 2', yr: { fr: '2025–2026', en: '2025–2026' },
         degree: { fr: 'Internet des Objets (IoT)', en: 'Internet of Things (IoT)' },
         org: { fr: 'Université Marie & Louis Pasteur, UFR STGI · Montbéliard, France', en: 'Université Marie & Louis Pasteur, UFR STGI · Montbéliard, France' },
         dist: null,
@@ -1164,14 +1202,13 @@
       { name: 'corba-bank-system', domain: 'Distributed', featured: false, tags: ['CORBA', 'Java', 'distributed objects'], fr: 'Système bancaire distribué basé sur CORBA et objets distants.', en: 'Distributed banking system based on CORBA and remote objects.' },
       { name: 'jmx-rmi-bank-management', domain: 'Distributed', featured: false, tags: ['JMX', 'RMI', 'Java', 'management'], fr: 'Gestion bancaire distribuée avec JMX/RMI et supervision d\u2019objets Java.', en: 'Distributed bank management with JMX/RMI and Java object supervision.' },
       { name: 'java-parent-child-ipc', domain: 'Distributed', featured: false, tags: ['Java', 'IPC', 'processes'], fr: 'Communication inter-processus parent/enfant en Java.', en: 'Parent/child inter-process communication in Java.' },
-      { name: 'java-tcp-chat', domain: 'Networks', featured: false, tags: ['Java', 'TCP', 'sockets'], fr: 'Chat TCP client/serveur basé sur sockets Java.', en: 'Client/server TCP chat based on Java sockets.' },
+      { name: 'java-socket-chat-application', domain: 'Networks', featured: false, tags: ['Java', 'TCP', 'sockets'], fr: 'Chat TCP client/serveur basé sur sockets Java.', en: 'Client/server TCP chat based on Java sockets.' },
       { name: 'packet-tracer-vlan-nat-acl-network', domain: 'Networks', featured: false, tags: ['Cisco', 'VLAN', 'NAT', 'ACL', 'routing'], fr: 'Lab Cisco Packet Tracer avec VLAN, NAT, ACL, routage et segmentation réseau.', en: 'Cisco Packet Tracer lab with VLANs, NAT, ACLs, routing and network segmentation.' },
       { name: '5g-nr-map-planner', domain: 'Networks', featured: false, tags: ['5G NR', 'OSM', 'radio planning', 'maps'], fr: 'Planificateur cartographique autour de paramètres 5G NR, couverture et métriques de réseau.', en: 'Map planner around 5G NR parameters, coverage and network metrics.' },
       { name: 'lte-link-budget-throughput', domain: 'Networks', featured: false, tags: ['LTE', 'link budget', 'SINR', 'throughput'], fr: 'Analyse LTE sur link budget, SINR, modulation et débit utile.', en: 'LTE analysis around link budget, SINR, modulation and useful throughput.' },
       { name: 'node-mqtt-pubsub', domain: 'API', featured: false, tags: ['Node.js', 'MQTT', 'pub/sub'], fr: 'Projet pub/sub MQTT en Node.js pour messages IoT.', en: 'MQTT pub/sub project in Node.js for IoT messages.' },
       { name: 'switchboard-iot-messaging-lab', domain: 'IoT', featured: false, tags: ['MQTT', 'AMQP', 'STOMP', 'CoAP'], fr: 'Lab de messagerie IoT comparant MQTT, AMQP, STOMP et CoAP.', en: 'IoT messaging lab comparing MQTT, AMQP, STOMP and CoAP.' },
       { name: 'sensor-network-graph-analyzer', domain: 'Embedded', featured: false, tags: ['C++', 'sensor networks', 'graphs'], fr: 'Analyse de graphes pour réseaux de capteurs en C++.', en: 'Graph analysis for sensor networks in C++.' },
-      { name: 'arduino-self-balancing-robot', domain: 'Embedded', featured: false, tags: ['Arduino', 'C++', 'robotics', 'control'], fr: 'Robot auto-équilibré Arduino avec logique de contrôle.', en: 'Arduino self-balancing robot with control logic.' },
       { name: 'blinky-border-light-animation', domain: 'Embedded', featured: false, tags: ['C++', 'visible simulation', 'animation'], fr: 'Animation lumineuse distribuée en environnement de simulation modulaire.', en: 'Distributed light animation in a modular simulation environment.' },
       { name: 'catom-meta-module-locomotion', domain: 'Embedded', featured: false, tags: ['C++', 'modular robotics', 'simulation'], fr: 'Locomotion de modules robotiques en simulation C++.', en: 'Robotic module locomotion in C++ simulation.' },
       { name: 'border-search-visiblesim', domain: 'Embedded', featured: false, tags: ['C++', 'VisibleSim', 'distributed algorithms'], fr: 'Recherche de bordure en simulation distribuée.', en: 'Border search in distributed simulation.' },
@@ -1192,6 +1229,8 @@
       { name: 'wedding-guest-manager', domain: 'Apps', featured: false, tags: ['web app', 'data management'], fr: 'Application de gestion d\u2019invités avec données structurées.', en: 'Guest management application with structured data.' },
       { name: 'kotlin-notes', domain: 'Apps', featured: false, tags: ['Kotlin', 'mobile', 'notes'], fr: 'Application mobile de notes en Kotlin.', en: 'Mobile notes application in Kotlin.' },
       { name: 'java-swing-calculator', domain: 'Apps', featured: false, tags: ['Java', 'Swing', 'desktop'], fr: 'Calculatrice desktop en Java Swing.', en: 'Desktop calculator in Java Swing.' },
+      { name: 'sliding-blocks-locomotion', domain: 'Embedded', featured: false, tags: ['C++', 'VisibleSim', 'modular robotics'], fr: 'Simulation de locomotion distribuée avec des modules glissants dans VisibleSim.', en: 'Distributed locomotion simulation with sliding modules in VisibleSim.' },
+      { name: 'tic-tac-toe-qlearning-c', domain: 'AI', featured: false, tags: ['C', 'Q-learning'], fr: 'Jeu de morpion en terminal avec un adversaire entraîné par Q-learning.', en: 'Terminal tic-tac-toe game with a Q-learning opponent.' },
     ];
     // de-dup by name (keep first)
     const seen = new Set();
@@ -1200,7 +1239,105 @@
     /* ============================================================
        STATE + HELPERS
        ============================================================ */
-    let lang = 'fr';
+    const projectNotes = {
+  "secure-iot-monitoring-platform": [
+    "Supervision d’un parc IoT",
+    "IoT fleet monitoring",
+    [
+      "Ingérer les mesures MQTT et les historiser dans PostgreSQL.",
+      "Exposer les mesures via FastAPI et suivre les métriques avec Prometheus et Grafana."
+    ],
+    [
+      "Ingest MQTT readings and store their history in PostgreSQL.",
+      "Expose telemetry through FastAPI and monitor metrics with Prometheus and Grafana."
+    ]
+  ],
+  "irrigation-iot-stack": [
+    "Irrigation connectée",
+    "Connected irrigation",
+    [
+      "Acheminer les mesures des capteurs ESP32 vers une passerelle Raspberry Pi.",
+      "Historiser les mesures avec InfluxDB et consulter les alertes et indicateurs via les interfaces web et mobile."
+    ],
+    [
+      "Send measurements from ESP32 sensors to a Raspberry Pi gateway.",
+      "Store readings in InfluxDB and surface alerts and metrics through web and mobile interfaces."
+    ]
+  ],
+  "sentinel-live-iot-twin": [
+    "Jumeau numérique IoT en direct",
+    "Live IoT digital twin",
+    [
+      "Collecter la télémétrie MQTT et attribuer un score aux anomalies.",
+      "Diffuser les alertes en STOMP vers le tableau de bord opérateur."
+    ],
+    [
+      "Ingest MQTT telemetry and score anomalies.",
+      "Stream STOMP alerts to the operator dashboard."
+    ]
+  ],
+  "indoor-positioning-wifi-knn": [
+    "Localisation intérieure par Wi-Fi",
+    "Indoor Wi-Fi positioning",
+    [
+      "Estimer une position à partir d’empreintes Wi-Fi RSSI et d’un KNN pondéré.",
+      "Afficher la position sur deux étages dans une interface 3D."
+    ],
+    [
+      "Estimate location using Wi-Fi RSSI fingerprints and weighted KNN.",
+      "Display the result across two floors in a 3D interface."
+    ]
+  ],
+  "wireguard-site-to-site-lab": [
+    "Interconnexion sécurisée de deux sites",
+    "Secure site-to-site networking",
+    [
+      "Relier deux réseaux avec WireGuard et configurer leurs routes.",
+      "Configurer les règles de pare-feu et documenter la procédure de mise en service."
+    ],
+    [
+      "Connect two networks through WireGuard and configure their routes.",
+      "Configure firewall rules and document the commissioning procedure."
+    ]
+  ],
+  "packet-capture-analyzer": [
+    "Analyse de captures réseau",
+    "Network capture analysis",
+    [
+      "Lire des captures PCAP et regrouper les paquets par flux et protocole.",
+      "Faciliter l’inspection des échanges pour diagnostiquer le trafic."
+    ],
+    [
+      "Read PCAP captures and group packets by flow and protocol.",
+      "Make exchanges easier to inspect when troubleshooting network traffic."
+    ]
+  ],
+  "lora-positioning-signal-lab": [
+    "Mesure de signal LoRa",
+    "LoRa signal measurement",
+    [
+      "Collecter des mesures RSSI avec un firmware Arduino en C++.",
+      "Analyser les traces série pour étudier leur emploi en localisation."
+    ],
+    [
+      "Collect RSSI measurements with Arduino firmware in C++.",
+      "Analyse serial logs to investigate their use in positioning."
+    ]
+  ],
+  "osm-road-network-pathfinder": [
+    "Calcul d’itinéraires sur OpenStreetMap",
+    "OpenStreetMap road routing",
+    [
+      "Construire un graphe routier avec sens de circulation et coûts liés à la vitesse.",
+      "Calculer un chemin avec A* et le visualiser sur une carte Folium."
+    ],
+    [
+      "Build a road graph with one-way restrictions and speed-based costs.",
+      "Compute a route with A* and visualise it on a Folium map."
+    ]
+  ]
+};
+    let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'fr';
     let activeLayer = 'networks';
     let filter = 'All';
     let term = '';
@@ -1222,6 +1359,10 @@
       });
       $('#langBtn').textContent = lang === 'fr' ? 'EN' : 'FR';
       $('#search').placeholder = L().searchPh;
+      $('#search').setAttribute('aria-label', lang === 'fr' ? 'Rechercher un projet' : 'Search projects');
+      $('#langBtn').setAttribute('aria-label', lang === 'fr' ? 'Switch to English' : 'Passer en français');
+      document.querySelectorAll('[data-mucar-link]').forEach((a) => { a.href = 'mucar.html' + (lang === 'en' ? '?lang=en' : ''); });
+      document.title = lang === 'en' ? 'Ahmed-Imad Hamaili · Connected systems and mobility' : 'Ahmed-Imad Hamaili · Systèmes connectés et mobilité';
     }
 
     function renderStack() {
@@ -1241,8 +1382,7 @@
           $('#stack').scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       });
-      $('#mRepos').textContent = repoList.length + '+';
-      $('#mLayers').textContent = layers.length;
+
     }
 
     function renderExperience() {
@@ -1257,7 +1397,7 @@
             <div class="ctags">${x.tools.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
             ${x.metrics.length ? `<div class="texp-metrics">${x.metrics.map((m) => `<span>${esc(tr(m))}</span>`).join('')}</div>` : ''}
             ${x.repo ? `<a class="texp-link" href="${repoUrl(x.repo)}" target="_blank" rel="noreferrer">${esc(x.repo)} ↗</a>`
-                     : (x.repoNote ? `<p class="texp-org" style="margin-top:12px">${esc(tr(x.repoNote))}</p>` : '')}
+                     : (x.projectLink ? `<a class="text-link experience-link" href="${x.projectLink.url}${x.id === 'mucar' && lang === 'en' ? '?lang=en' : ''}">${esc(tr(x.projectLink))} ↗</a>` : '')}
           </div>
         </article>`).join('');
     }
@@ -1319,29 +1459,35 @@
     function renderFilters() {
       const order = ['All', 'Software', 'API', 'Networks', 'IoT', 'Security', 'Data', 'DevOps', 'Distributed', 'AI', 'Mobility', 'Embedded', 'Apps'];
       $('#filters').innerHTML = order.map((f) => `
-        <button class="fbtn ${f === filter ? 'active' : ''}" type="button" data-f="${f}">${esc(L().filters[f])}</button>`).join('');
+        <button class="fbtn ${f === filter ? 'active' : ''}" type="button" aria-pressed="${f === filter}" data-f="${f}">${esc(L().filters[f])}</button>`).join('');
       $('#filters').querySelectorAll('.fbtn').forEach((b) => {
-        b.addEventListener('click', () => { filter = b.dataset.f; renderFilters(); renderProjects(); });
+        b.addEventListener('click', () => { filter = b.dataset.f; renderFilters(); renderProjects(); $('#filters [aria-pressed=true]').focus({ preventScroll: true }); });
       });
     }
 
     function match(p) {
       const okF = filter === 'All' || p.domain === filter;
-      const hay = [p.name, p.domain, p.fr, p.en, ...p.tags].join(' ').toLowerCase();
-      return okF && hay.includes(term.toLowerCase());
+      const normalize = (text) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
+      const hay = [p.name, p.domain, p.fr, p.en, ...p.tags, ...(projectNotes[p.name] || []).flat()].join(' ');
+      return okF && normalize(hay).includes(normalize(term.trim()));
     }
 
     function renderProjects() {
       const list = repoList.filter(match);
       const feat = list.filter((p) => p.featured);
-      $('#featured').innerHTML = feat.map((p) => `
+      $('#featured').innerHTML = feat.map((p) => {
+        const note = projectNotes[p.name];
+        const title = note ? note[lang === 'fr' ? 0 : 1] : p.name;
+        const points = note ? note[lang === 'fr' ? 2 : 3] : [p[lang]];
+        return `
         <article class="card">
-          <div class="meta"><span class="dom">${esc(p.domain)}</span><span class="key">${esc(L().keyProject)}</span></div>
-          <h3>${esc(p.name)}</h3>
-          <p class="desc">${esc(p[lang])}</p>
+          <div class="meta"><span class="dom">${esc(L().filters[p.domain] || p.domain)}</span></div>
+          <h3>${esc(title)}</h3>
+          <ul class="project-points">${points.map((point) => `<li>${esc(point)}</li>`).join('')}</ul>
           <div class="ctags">${p.tags.slice(0, 5).map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
           <a class="open" href="${repoUrl(p.name)}" target="_blank" rel="noreferrer">${esc(L().openRepo)} ↗</a>
-        </article>`).join('');
+        </article>`;
+      }).join('');
 
       const rest = list.filter((p) => !p.featured);
       $('#repoIndex').innerHTML = rest.map((p) => `
@@ -1353,6 +1499,7 @@
         </a>`).join('');
 
       $('#count').textContent = L().countTpl(list.length);
+      $('#no-results').hidden = list.length !== 0;
     }
 
     function renderAll() { applyI18n(); renderStack(); renderExperience(); renderEducation(); renderFocus(); renderFilters(); renderProjects(); }
@@ -1360,17 +1507,19 @@
     /* ============================================================
        EVENTS
        ============================================================ */
-    $('#langBtn').addEventListener('click', () => { lang = lang === 'fr' ? 'en' : 'fr'; renderAll(); });
+    $('#langBtn').addEventListener('click', () => {
+      lang = lang === 'fr' ? 'en' : 'fr';
+      const url = new URL(location.href);
+      if (lang === 'en') url.searchParams.set('lang', 'en');
+      else url.searchParams.delete('lang');
+      history.replaceState(null, '', url);
+      renderAll();
+    });
     $('#search').addEventListener('input', (e) => { term = e.target.value; renderProjects(); });
 
     const topBar = $('.top');
     window.addEventListener('scroll', () => { topBar.dataset.elevated = window.scrollY > 8 ? 'true' : 'false'; }, { passive: true });
 
-    // reveal on scroll
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.rev').forEach((el) => io.observe(el));
 
     renderAll();
   </script>
