@@ -636,7 +636,7 @@
         <div class="head rev">
           <p class="eyebrow" data-i18n="expKick">expérience</p>
           <h2 data-i18n="expTitle">Pas que des dépôts. Du terrain aussi.</h2>
-          <p data-i18n="expText">Cinq expériences, du réseau d’entreprise à la recherche en mobilité, en passant par l’IoT et l’infrastructure cloud.</p>
+          <p data-i18n="expText">Six expériences et laboratoires, du réseau d’entreprise à la recherche en mobilité, en passant par l’administration Linux/Windows AD, l’IoT et le cloud.</p>
         </div>
         <div class="timeline" id="timeline"></div>
       </div>
@@ -839,7 +839,7 @@
         profilePos: 'Le réseau, la donnée et la cybersécurité ne sont pas des à-côtés : ce sont les conditions pour qu\u2019une chaîne IoT tienne en production.',
         expKick: 'expérience',
         expTitle: 'Pas que des dépôts. Du terrain aussi.',
-        expText: 'Cinq expériences, du réseau d\u2019entreprise à la recherche en mobilité, en passant par l\u2019IoT et l\u2019infrastructure cloud.',
+        expText: 'Six expériences et laboratoires, du réseau d\u2019entreprise à la recherche en mobilité, en passant par l\u2019administration Linux/Windows AD, l\u2019IoT et le cloud.',
         expCurrent: 'en cours',
         eduKick: 'formation · distinctions · langues',
         eduTitle: 'Six ans à Skikda, deux à Montbéliard.',
@@ -887,7 +887,7 @@
         keyProject: 'projet clé', openRepo: 'ouvrir le dépôt',
         master: 'Ce que je maîtrise', tools: 'Technologies', related: 'Projets liés', how: 'Comment ça se branche',
         countTpl: (n) => `${n} dépôt${n > 1 ? 's' : ''}`,
-        filters: { All: 'Tous', Software: 'Logiciel', API: 'API', Networks: 'Réseaux', IoT: 'IoT', Security: 'Cyber', Data: 'Données', DevOps: 'DevOps', Distributed: 'Distribué', AI: 'IA', Mobility: 'Mobilité', Embedded: 'Embarqué', Apps: 'Applications' },
+        filters: { All: 'Tous', SysAdmin: 'Admin Sys', Software: 'Logiciel', API: 'API', Networks: 'Réseaux', IoT: 'IoT', Security: 'Cyber', Data: 'Données', DevOps: 'DevOps', Distributed: 'Distribué', AI: 'IA', Mobility: 'Mobilité', Embedded: 'Embarqué', Apps: 'Applications' },
       },
       en: {
         brandRole: 'connected systems',
@@ -904,7 +904,7 @@
         profilePos: 'Networking, data and cybersecurity aren\u2019t side concerns — they\u2019re what keeps an IoT chain working in production.',
         expKick: 'experience',
         expTitle: 'Not just repos. Field work too.',
-        expText: 'Five experiences, from enterprise networking to mobility research, with hands-on IoT and cloud infrastructure in between.',
+        expText: 'Six experiences and labs, from enterprise networking to mobility research, spanning Linux/Windows AD administration, IoT and cloud infrastructure.',
         expCurrent: 'ongoing',
         eduKick: 'education · honors · languages',
         eduTitle: 'Six years in Skikda, two in Montbéliard.',
@@ -952,7 +952,7 @@
         keyProject: 'key project', openRepo: 'open repository',
         master: 'What I work with', tools: 'Technologies', related: 'Linked projects', how: 'How it plugs in',
         countTpl: (n) => `${n} repositor${n > 1 ? 'ies' : 'y'}`,
-        filters: { All: 'All', Software: 'Software', API: 'APIs', Networks: 'Networks', IoT: 'IoT', Security: 'Cyber', Data: 'Data', DevOps: 'DevOps', Distributed: 'Distributed', AI: 'AI', Mobility: 'Mobility', Embedded: 'Embedded', Apps: 'Apps' },
+        filters: { All: 'All', SysAdmin: 'SysAdmin', Software: 'Software', API: 'APIs', Networks: 'Networks', IoT: 'IoT', Security: 'Cyber', Data: 'Data', DevOps: 'DevOps', Distributed: 'Distributed', AI: 'AI', Mobility: 'Mobility', Embedded: 'Embedded', Apps: 'Apps' },
       },
     };
 
@@ -999,23 +999,27 @@
         },
       },
       {
-        id: 'systems', domain: 'Embedded', color: '#8fd6c8',
-        tier: { fr: 'edge', en: 'edge' },
-        carry: { fr: 'l\u2019exécution', en: 'the runtime' },
-        title: { fr: 'Systèmes et scripting', en: 'Systems and scripting' },
+        id: 'systems', domain: 'SysAdmin', color: '#8fd6c8',
+        tier: { fr: 'système', en: 'systems' },
+        carry: { fr: 'l\u2019administration', en: 'the ops' },
+        title: { fr: 'Administration systèmes et scripting', en: 'Systems administration and scripting' },
         summary: {
-          fr: 'Maîtrise de l\u2019environnement d\u2019exécution : Linux/Windows, scripts Bash/Shell, automatisation, logs, outils CLI et habitudes de dev système.',
-          en: 'Control of the runtime environment: Linux/Windows, Bash/Shell scripts, automation, logs, CLI tools and system-dev habits.',
+          fr: 'Administration Linux et Windows Server / Active Directory, configuration réseau Netplan, permissions & ACL, services systemd, diagnostics ressources et bancs de validation Bash/PowerShell/Python.',
+          en: 'Linux and Windows Server / Active Directory administration, Netplan networking, Unix permissions & ACLs, systemd services, resource diagnostics and Bash/PowerShell/Python validation benches.',
         },
         mastery: {
-          fr: ['Linux Debian/Ubuntu/Kali et Windows', 'Bash, Shell, scripts d\u2019automatisation et commandes système', 'Organisation de projets, tests, validation et documentation'],
-          en: ['Linux Debian/Ubuntu/Kali and Windows', 'Bash, Shell, automation scripts and system commands', 'Project organization, tests, validation and documentation'],
+          fr: ['Linux (Ubuntu Server, Debian, Kali) : Netplan multi-NIC, permissions Unix/ACL, SSH/SCP, systemd, journalctl et sauvegardes (règle 3-2-1)',
+               'Windows Server 2025 & Active Directory : forêt AD DS, DNS interne (SRV), OU/comptes/groupes GG-*, jointure Windows 11, Kerberos/LDAP, notions GPO, NTFS/SMB & DHCP',
+               'Scripting & validation : Bash (set -euo pipefail, codes retour), PowerShell (scripts AD idempotents), Python (JSON, sondes HTTP /health, pytest)'],
+          en: ['Linux (Ubuntu Server, Debian, Kali): multi-NIC Netplan, Unix permissions/ACLs, SSH/SCP, systemd, journalctl and backup/restore hygiene (3-2-1 rule)',
+               'Windows Server 2025 & Active Directory: AD DS forest, internal DNS (SRV), OUs/users/GG-* groups, Windows 11 domain join, Kerberos/LDAP, GPO/NTFS/SMB & DHCP concepts',
+               'Scripting & validation: Bash (set -euo pipefail, exit codes), PowerShell (idempotent AD scripts), Python (JSON validation, HTTP /health checks, pytest)'],
         },
-        tools: ['Linux', 'Debian', 'Ubuntu', 'Kali', 'Windows', 'Bash', 'Shell', 'CLI', 'logs'],
-        projects: ['proxmox-automation-lab', 'network-monitoring-stack', 'packet-capture-analyzer', 'kubernetes-allocation-app'],
+        tools: ['Ubuntu Server', 'Linux', 'Windows Server 2025', 'Active Directory', 'DNS', 'PowerShell', 'Bash', 'Netplan', 'systemd', 'journalctl', 'SSH/SCP', 'POSIX ACL', 'Python', 'pytest'],
+        projects: ['linux-admin-validation-lab', 'windows-ad-lab', 'proxmox-automation-lab', 'network-monitoring-stack', 'packet-capture-analyzer'],
         how: {
-          fr: 'Elle rend les projets installables, débogables et maintenables : setup, validation, automatisation et maintenance au quotidien.',
-          en: 'It makes projects installable, debuggable and maintainable: setup, validation, automation and day-to-day maintenance.',
+          fr: 'Elle rend les infrastructures exploitables, auditées et reproductibles : annuaire, droits, réseau hôte, diagnostics incidents et automatisation quotidienne.',
+          en: 'It keeps infrastructures operable, auditable and reproducible: directory services, access control, host networking, incident diagnostics and daily automation.',
         },
       },
       {
@@ -1203,6 +1207,23 @@
         projectLink: { url: '#publications', fr: 'Voir les publications', en: 'View the publications' },
       },
       {
+        id: 'sysadmin-labs', current: false,
+        when: { fr: 'Nov. 2026', en: 'Nov. 2026' },
+        role: { fr: 'Laboratoires d’Administration Systèmes & Réseaux — Linux & Windows Server AD', en: 'Systems & Network Administration Labs — Linux & Windows Server AD' },
+        org: { fr: 'Laboratoires personnels (VirtualBox & VPS) · Montbéliard, France', en: 'Personal laboratories (VirtualBox & VPS) · Montbéliard, France' },
+        body: {
+          fr: ['Administration Linux (Ubuntu Server 24.04) : VM VirtualBox à 3 interfaces (NAT, Host-Only, Bridge DHCP avec métrique Netplan 300), comptes et groupes (devteam), permissions Unix (750/640) et diagnostic Permission denied, accès SSH/SCP et analyse d’incidents.',
+               'Exploitation & validation Linux : diagnostic ressources VPS (uptime, load, RAM/swap, disque 82 %, inodes, systemd/journalctl, post-mortem saturation sauvegardes) et banc de tests automatisés Bash, Python (JSON, sonde HTTP /health) et pytest.',
+               'Administration Windows Server 2025 & Active Directory : réseau interne isolé LAB-AD (192.168.50.0/24), promotion DC SRV-AD01-1 et forêt lab.test (AD DS, DNS, SYSVOL/NETLOGON, LDAP TCP/389), création des OU (Informatique, RH, Finances), comptes et groupes GG-*, et jointure Windows 11 (CLIENT-01, whoami = LAB\\imad.it).'],
+          en: ['Linux administration (Ubuntu Server 24.04): 3-NIC VirtualBox lab (NAT, Host-Only, Bridge DHCP with Netplan route-metric 300), users/groups (devteam), Unix permissions (750/640) & Permission denied troubleshooting, SSH/SCP hardening and incident diagnostics.',
+               'Linux operations & validation bench: remote VPS resource audit (uptime, load, RAM/swap, 82% disk, inodes, systemd/journalctl, backup saturation post-mortem) plus reproducible Bash, Python (JSON config, HTTP /health probe) and pytest validation tooling.',
+               'Windows Server 2025 & Active Directory: isolated LAB-AD internal network (192.168.50.0/24), DC promotion (SRV-AD01-1, forest lab.test, AD DS, DNS, SYSVOL/NETLOGON, LDAP TCP/389), OUs (Informatique, RH, Finances), accounts & GG-* groups, and Windows 11 domain join (CLIENT-01, whoami = LAB\\imad.it).'],
+        },
+        tools: ['Ubuntu Server 24.04', 'Netplan', 'systemd', 'Bash', 'Python/pytest', 'Windows Server 2025', 'Active Directory', 'DNS', 'PowerShell', 'VirtualBox'],
+        metrics: [],
+        repos: ['linux-admin-validation-lab', 'windows-ad-lab'],
+      },
+      {
         id: 'cloud', current: false,
         when: { fr: '2024 – 2025', en: '2024 – 2025' },
         role: { fr: 'Virtualisation & Cloud — Proxmox, Docker, Kubernetes, AWS', en: 'Virtualization & Cloud — Proxmox, Docker, Kubernetes, AWS' },
@@ -1319,6 +1340,8 @@
     ];
 
     const projects = [
+      { name: 'linux-admin-validation-lab', domain: 'SysAdmin', featured: true, tags: ['Ubuntu 24.04', 'Netplan', 'systemd', 'Bash', 'Python/pytest', 'SSH', 'POSIX ACL'], fr: 'Laboratoire d’administration Linux (Ubuntu Server, Netplan multi-NIC, permissions Unix/ACL, SSH/SCP, audit VPS, systemd) et banc de validation Bash/Python/pytest.', en: 'Linux administration lab (Ubuntu Server, multi-NIC Netplan, Unix permissions/ACLs, SSH/SCP, VPS resource audit, systemd) with Bash/Python/pytest validation bench.' },
+      { name: 'windows-ad-lab', domain: 'SysAdmin', featured: true, tags: ['Windows Server 2025', 'Active Directory', 'DNS', 'PowerShell', 'Kerberos', 'VirtualBox'], fr: 'Laboratoire Active Directory isolé sous VirtualBox : Windows Server 2025 (forêt lab.test, AD DS, DNS, SYSVOL, OU/groupes), jointure Windows 11 et scripts PowerShell.', en: 'Isolated VirtualBox Active Directory lab: Windows Server 2025 (lab.test forest, AD DS, DNS, SYSVOL, OUs/groups), Windows 11 domain join and PowerShell scripts.' },
       { name: 'secure-iot-monitoring-platform', domain: 'IoT', featured: true, tags: ['MQTT', 'FastAPI', 'PostgreSQL', 'Vue', 'Docker', 'Prometheus', 'Grafana'], fr: 'Plateforme de supervision IoT avec télémétrie MQTT, API, base PostgreSQL, dashboard web, métriques Prometheus et visualisation Grafana.', en: 'IoT monitoring platform with MQTT telemetry, API, PostgreSQL storage, web dashboard, Prometheus metrics and Grafana visualization.' },
       { name: 'irrigation-iot-stack', domain: 'IoT', featured: true, tags: ['ESP32', 'Raspberry Pi', 'MQTT', 'Node-RED', 'InfluxDB', 'Grafana', 'Kotlin'], fr: 'Système IoT d\u2019irrigation avec capteurs, pipeline MQTT, Node-RED, stockage InfluxDB, Grafana, alertes et application mobile.', en: 'IoT irrigation system with sensors, MQTT pipeline, Node-RED, InfluxDB storage, Grafana, alerts and mobile app.' },
       { name: 'sentinel-live-iot-twin', domain: 'IoT', featured: true, tags: ['MQTT', 'STOMP', 'AI scoring', 'dashboard', 'monitoring'], fr: 'Jumeau numérique IoT temps réel avec télémétrie MQTT, scoring d\u2019anomalie, alertes STOMP et tableau de bord opérateur.', en: 'Real-time IoT digital twin with MQTT telemetry, anomaly scoring, STOMP alerts and an operator dashboard.' },
@@ -1372,6 +1395,30 @@
        STATE + HELPERS
        ============================================================ */
     const projectNotes = {
+  "linux-admin-validation-lab": [
+    "Administration Linux & banc de validation",
+    "Linux administration & validation lab",
+    [
+      "Configurer Ubuntu Server 24.04 multi-NIC (Netplan metric 300), droits Unix/ACL, SSH/SCP, services systemd et audit ressources VPS.",
+      "Automatiser les contrôles fichiers, réseau, JSON et /health en Bash, Python et pytest avec schémas d’architecture et journal d’incidents."
+    ],
+    [
+      "Configure multi-NIC Ubuntu Server 24.04 (Netplan metric 300), Unix permissions/ACLs, SSH/SCP, systemd units and VPS resource audits.",
+      "Automate file, network, JSON config and HTTP /health checks in Bash, Python and pytest with architecture diagrams and incident logs."
+    ]
+  ],
+  "windows-ad-lab": [
+    "Windows Server 2025 & Active Directory",
+    "Windows Server 2025 & Active Directory lab",
+    [
+      "Déployer une forêt AD DS isolée (lab.test, DNS interne, SYSVOL/NETLOGON, LDAP 389), des OU/comptes/groupes et joindre Windows 11.",
+      "Fournir des scripts PowerShell idempotents (sans secrets), des schémas topologiques et une feuille de route GPO, NTFS/SMB, DHCP et DC réplica."
+    ],
+    [
+      "Deploy an isolated AD DS forest (lab.test, internal DNS, SYSVOL/NETLOGON, LDAP 389), OUs/accounts/groups and join Windows 11.",
+      "Provide idempotent PowerShell scripts (zero hardcoded secrets), topology diagrams and a GPO, NTFS/SMB, DHCP and replica DC roadmap."
+    ]
+  ],
   "secure-iot-monitoring-platform": [
     "Supervision d’un parc IoT",
     "IoT fleet monitoring",
@@ -1538,8 +1585,9 @@
             <div class="texp-body">${x.body[lang].map((p) => `<p>${esc(p)}</p>`).join('')}</div>
             <div class="ctags">${x.tools.map((t) => `<span class="tag">${esc(t)}</span>`).join('')}</div>
             ${x.metrics.length ? `<div class="texp-metrics">${x.metrics.map((m) => `<span>${esc(tr(m))}</span>`).join('')}</div>` : ''}
-            ${x.repo ? `<a class="texp-link" href="${repoUrl(x.repo)}" target="_blank" rel="noreferrer">${esc(x.repo)} ↗</a>`
-                     : (x.projectLink ? `<a class="text-link experience-link" href="${x.projectLink.url}${x.id === 'mucar' && lang === 'en' ? '?lang=en' : ''}">${esc(tr(x.projectLink))} ↗</a>` : '')}
+            ${x.repos ? `<div class="texp-links">${x.repos.map((r) => `<a class="texp-link" href="${repoUrl(r)}" target="_blank" rel="noreferrer">${esc(r)} ↗</a>`).join('')}</div>`
+                     : (x.repo ? `<a class="texp-link" href="${repoUrl(x.repo)}" target="_blank" rel="noreferrer">${esc(x.repo)} ↗</a>`
+                     : (x.projectLink ? `<a class="text-link experience-link" href="${x.projectLink.url}${x.id === 'mucar' && lang === 'en' ? '?lang=en' : ''}">${esc(tr(x.projectLink))} ↗</a>` : ''))}
           </div>
         </article>`).join('');
     }
@@ -1614,7 +1662,7 @@
     function renderFocus() { renderRail(); renderPanel(); }
 
     function renderFilters() {
-      const order = ['All', 'Software', 'API', 'Networks', 'IoT', 'Security', 'Data', 'DevOps', 'Distributed', 'AI', 'Mobility', 'Embedded', 'Apps'];
+      const order = ['All', 'SysAdmin', 'Software', 'API', 'Networks', 'IoT', 'Security', 'Data', 'DevOps', 'Distributed', 'AI', 'Mobility', 'Embedded', 'Apps'];
       $('#filters').innerHTML = order.map((f) => `
         <button class="fbtn ${f === filter ? 'active' : ''}" type="button" aria-pressed="${f === filter}" data-f="${f}">${esc(L().filters[f])}</button>`).join('');
       $('#filters').querySelectorAll('.fbtn').forEach((b) => {

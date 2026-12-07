@@ -45,6 +45,7 @@
 .project-points li::marker { color: var(--amber); }
 .card .project-points { flex: 1; font-size: 14px; }
 .feature-link, .text-link, .experience-link { color: var(--amber-soft); font: 500 13px/1.45 var(--mono); }
+.texp-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 2px; }
 .feature-link, .experience-link { display: inline-block; margin-top: 6px; }
 .text-link:hover, .experience-link:hover, .mucar-feature:hover .feature-link { text-decoration: underline; text-underline-offset: .22em; }
 .feature-map img, .story-image img { display: block; width: 100%; height: auto; border: 1px solid var(--line-2); border-radius: 8px; }

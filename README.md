@@ -12,7 +12,7 @@ From sensor acquisition to decision-making, the portfolio shows how I work acros
 - Experience
 - Education, honors, languages & certifications
 - Interactive 10-layer system stack
-- Projects (44 repositories) & dedicated MuCAR case study (`mucar.html`)
+- Projects (46 repositories) & dedicated MuCAR case study (`mucar.html`)
 - Research publications & awards (IEEE Cybermatics 2026)
 - Contact
 
@@ -22,6 +22,7 @@ From sensor acquisition to decision-making, the portfolio shows how I work acros
 - Networks: TCP/IP, IPv4/IPv6, ARP, DNS, DHCP, TCP, UDP, ICMP, VLAN, trunking, STP, LACP, RIP, OSPF, EIGRP, BGP, NAT, PAT, ACL, VPN, IDS/IPS, Wireshark, PCAP
 - Software and APIs: Python, Java, C/C++, JavaScript, Dart, Kotlin, REST, GraphQL, SOAP, Flask, FastAPI, Node.js, Express.js
 - Data and observability: PostgreSQL, PostGIS, MongoDB, InfluxDB, ELK Stack, Prometheus, Grafana
+- Systems Administration: Ubuntu Server 24.04, Netplan, systemd, journalctl, POSIX ACLs, SSH/SCP, Windows Server 2025, Active Directory (AD DS), DNS, PowerShell, Kerberos, Bash, Python/pytest
 - DevOps and systems: Docker, Kubernetes, Proxmox, Terraform, GitLab CI, Ansible, Linux, Bash
 - Applied AI: supervised and unsupervised learning, deep learning, reinforcement learning, anomaly detection, time-series analysis and classification
 
