@@ -1,7 +1,6 @@
-@'
-# HAMAILI Imad · Connected Systems Portfolio
+# Ahmed-Imad Hamaili · Connected Systems Portfolio
 
-Bilingual portfolio presenting my work around connected systems: embedded IoT, TCP/IP networks, cybersecurity, DevOps, data pipelines, mobility systems and applied AI.
+Bilingual (FR/EN) portfolio presenting my work around connected systems: embedded IoT, TCP/IP networks, cybersecurity, DevOps, data pipelines, multimodal mobility systems and applied AI.
 
 ## Positioning
 
@@ -11,9 +10,10 @@ From sensor acquisition to decision-making, the portfolio shows how I work acros
 
 - Profile
 - Experience
-- Education
-- System stack
-- Projects
+- Education, honors, languages & certifications
+- Interactive 10-layer system stack
+- Projects (44 repositories) & dedicated MuCAR case study (`mucar.html`)
+- Research publications & awards (IEEE Cybermatics 2026)
 - Contact
 
 ## Technical focus
@@ -27,9 +27,9 @@ From sensor acquisition to decision-making, the portfolio shows how I work acros
 
 ## Repository
 
-This repository contains the static source of the portfolio.
+This repository contains the static source (`index.html`, `mucar.html`, `portfolio-additions.css`, WebP screenshots, and official certificate PDFs) deployed via GitHub Pages.
 
 ## Author
 
-HAMAILI Imad
-'@ | Set-Content -Path README.md -Encoding UTF8
+Ahmed-Imad Hamaili
+
